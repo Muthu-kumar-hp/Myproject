@@ -115,3 +115,72 @@
     border: 1px solid var(--yellow);
     background-color: var(--yellow);
 }
+
+/* ---------------- Menu Tabs Responsive ---------------- */
+
+@media (max-width: 992px) {
+
+    .menu-tabs {
+        flex-wrap: wrap; /* Allow wrap */
+        padding: 0 1rem;
+    }
+
+    .menu-tab-item {
+        width: 45%; /* 2 per row */
+        margin: 8px;
+    }
+
+    .menu-tab-item img {
+        margin-left: 0;
+        align-self: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .menu-tab-item {
+        width: 90%; /* 1 per row */
+    }
+
+    .menu-tab-item span {
+        font-size: 16px;
+    }
+}
+
+
+/* ---------------- Menu Content Responsive ---------------- */
+
+@media (max-width: 992px) {
+
+    .menu-tab-content.show {
+        padding: 0 20px;
+        justify-content: center;
+    }
+
+    .menu-tab-content .menu-item {
+        width: 45%; /* 2 cards */
+        margin-left: 0;
+    }
+
+    .menu-tab-content .menu-item .img img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .menu-tab-content.show {
+        padding: 0 10px;
+    }
+
+    .menu-tab-content .menu-item {
+        width: 90%; /* 1 card */
+    }
+
+    .menu-tab-content .menu-item .img img {
+        height: 180px;
+    }
+}

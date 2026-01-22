@@ -33,3 +33,30 @@
     height: 150px;
     resize: none;
 }
+/* ================= Contact Section Responsive ================= */
+
+@media (max-width: 768px) {
+
+    .contact-section .row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-section .row form {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .contact-section .row form .box {
+        width: 100%;   /* Full width on mobile */
+        font-size: 15px;
+    }
+
+    .contact-section .row form h3 {
+        font-size: 22px;
+    }
+
+    .contact-section .row form textarea {
+        height: 120px;
+    }
+}

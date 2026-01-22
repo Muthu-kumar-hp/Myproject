@@ -202,3 +202,112 @@ nav ul li .sub {
     transform: translateY(5px);
     margin: 0;
 }
+/* ================= FIXES & RESPONSIVE ================= */
+
+
+/* ---------- Dropdown Menu ---------- */
+
+.header nav ul li {
+    position: relative; /* Anchor */
+}
+
+.header nav ul li ul {
+    top: 100%;
+    right: 0;
+    left: auto;
+    min-width: 150px;
+}
+
+
+/* ---------- About Section ---------- */
+
+.about-section .row .image img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+
+/* ---------- Facility Section ---------- */
+
+.facility-section .container {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    flex-wrap: wrap;
+}
+
+.facility-section .container .content-box img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ---------- Chef Section ---------- */
+
+.team-card .img-wrapper {
+    overflow: hidden;
+}
+
+.team-card .img-wrapper:hover img {
+    transform: scale(1.1); /* Zoom */
+}
+
+
+/* ---------- Review Section ---------- */
+
+.review-item .container .img-box {
+    width: 80px;
+    height: 80px; /* Perfect circle */
+}
+
+.review-item .container .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ---------- Mobile Layout ---------- */
+
+@media (max-width: 768px) {
+
+    /* About */
+    .about-section .row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-section .row .content p {
+        text-align: center;
+    }
+
+    /* Facility */
+    .facility-section .container {
+        flex-direction: column;
+    }
+
+    /* Chef */
+    .chef-section .team-details {
+        flex-wrap: wrap;
+    }
+
+    .chef-section .team-details .team-card {
+        width: 90%;
+        height: auto;
+    }
+
+    /* Review */
+    .review-item {
+        padding: 25px;
+    }
+
+    .review-item .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .review-item .container .img-box {
+        margin: 0 0 10px 0;
+    }
+}

@@ -83,3 +83,83 @@
     transform: translateY(5px);
     margin: 0;
 }
+
+/* ---------------- Responsive Team Section ---------------- */
+
+@media (max-width: 992px) {
+    .chef-section .team-details {
+        flex-wrap: wrap;   /* Allow wrapping */
+        gap: 15px;
+    }
+
+    .chef-section .team-details .team-card {
+        width: 45%;        /* 2 cards per row */
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .chef-section .team-details {
+        flex-direction: column; /* One by one */
+        align-items: center;
+    }
+
+    .chef-section .team-details .team-card {
+        width: 90%;
+        height: auto;
+    }
+}
+
+/* ---------------- Image Fix ---------------- */
+
+.team-card .img-wrapper {
+    overflow: hidden;
+}
+
+.team-card .img-wrapper img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;  /* Prevent stretching */
+    transition: transform 0.3s ease;
+}
+
+/* Better Hover Effect */
+.team-card .img-wrapper:hover img {
+    transform: scale(1.1); /* Zoom instead of shrink */
+}
+
+
+/* ---------------- Review Section Responsive ---------------- */
+
+@media (max-width: 768px) {
+
+    .review-item {
+        padding: 25px;
+    }
+
+    .review-item .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .review-item .container .img-box {
+        margin-right: 0;
+        margin-bottom: 10px;
+        width: 80px;
+        height: 80px;
+    }
+
+    .review-item .container .img-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .review-item .container .text-holder .name {
+        font-size: 18px;
+    }
+
+    .review-item .comment {
+        font-size: 15px;
+    }
+}

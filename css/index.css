@@ -169,3 +169,145 @@ video {
     align-items: center;
     gap: 10px;
 }
+
+/* ================= RESPONSIVE FIX ================= */
+
+/* ---------- Header Section ---------- */
+
+@media (max-width: 992px) {
+
+    .header-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 60px 5%;
+    }
+
+    .text-area {
+        position: relative;
+        bottom: auto;
+        text-align: center;
+        margin-top: 120px;
+    }
+
+    .text-area h1 {
+        font-size: 45px;
+        line-height: 65px;
+        margin-left: 0;
+    }
+
+    .text-area h3 {
+        font-size: 24px;
+    }
+
+    .text-area p {
+        font-size: 16px;
+    }
+
+    .category {
+        position: relative;
+        bottom: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 40px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .text-area {
+        margin-top: 80px;
+        padding: 0 10px;
+    }
+
+    .text-area h1 {
+        font-size: 34px;
+        line-height: 50px;
+        -webkit-text-stroke: 0.7px var(--white);
+    }
+
+    .text-area h3 {
+        font-size: 20px;
+    }
+
+    .text-area p {
+        font-size: 15px;
+    }
+
+    .text-area .explore a {
+        display: inline-block;
+        margin: 8px 5px;
+    }
+
+    .item {
+        width: 90%;
+        justify-content: center;
+    }
+}
+
+
+/* ---------- Gallery Section ---------- */
+
+@media (max-width: 992px) {
+
+    .gallery-wrapper .gallery-img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery-wrapper .gallery-img {
+        width: 90%;
+    }
+}
+
+
+/* ---------- Counter Section ---------- */
+
+@media (max-width: 900px) {
+
+    .count {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .counter-container {
+        width: 45%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .counter-container {
+        width: 90%;
+    }
+
+    .num,
+    .plus {
+        font-size: 30px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+}
+
+
+/* ---------- Video Section ---------- */
+
+@media (max-width: 768px) {
+
+    .video-container {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+        

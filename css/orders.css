@@ -1,4 +1,15 @@
-.order1{
+.order1 {
     width: 40%;
-    height: 40%;
+    max-width: 400px;   /* prevents too big on large screens */
+    height: auto;      /* keeps ratio */
+}
+.order1 img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .order1 {
+        width: 80%;   /* bigger on mobile */
+    }
 }
